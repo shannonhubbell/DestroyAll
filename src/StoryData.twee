@@ -1,0 +1,15 @@
+:: StoryTitle
+Destroy All
+
+
+:: StoryAuthor
+Shannon Hubbell
+
+:: StoryData
+{
+  "ifid": "B03ED9F3-A7DF-461B-B224-C78CE7724529",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "start": "Start Screen",
+  "zoom": 1
+} 
