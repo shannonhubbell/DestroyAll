@@ -1,6 +1,6 @@
-# Destroy All in VS Code
+# Destroy All
 
-This project is written in Twee for [Twine](https://twinery.org/) using the
+"Destroy All" is a hypertext science fiction poem, written in Twee for [Twine](https://twinery.org/) using the
 SugarCube 2 story format. Edit the text and passages in `src/`; the playable
 HTML in `build/` is a generated output.
 
