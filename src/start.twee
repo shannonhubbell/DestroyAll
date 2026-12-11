@@ -1,10 +1,13 @@
-:: Start Screen
+:: Start Screen [prologue]
 In the beginning there is only you,
 a world-spanning sea of slime.
+
+<img src="img/frame-01.png" alt="" height="200">
+
 You do not ache for company,
 [[for you have never known it.]]
 
-:: for you have never known it.
+:: for you have never known it. [prologue]
 You've placidly watched
 as worlds slipped and collided
 across the ecliptic plane.
@@ -12,10 +15,12 @@ With time, Earth's sisters
 settled down with scores of moons
 to call their own. But never Earth.
 
+<img src="img/frame-02.png" alt="" width="500" style="border: 1px solid #FFF;">
+
 That's okay by you.
 [[But what's this coming?]]
 
-:: But what's this coming?
+:: But what's this coming? [prologue]
 There is a tidal tug
 at your distributed guts.
 Millions of lidless eyes
@@ -23,21 +28,28 @@ perched on fungal stalks
 sprout from across your body,
 straining to examine your visitor.
 
+<img src="img/frame-03.png" alt="" height="250" style="border: 1px solid #FFF;">
+
 A world. A new world. [[New to you anyway.]]
 
-:: New to you anyway.
+:: New to you anyway. [prologue]
 They will call her Theia some day,
 but for now she has no name.
+
+<img src="img/frame-04.png" alt="" height="250" style="border: 1px solid #FFF;">
+
 The rogue planet seems to hang
 motionless in the sky,
-but it is approaching.
+but she is approaching.
 [[Fast.]]
 
-:: Fast.
+:: Fast. [prologue]
 Like any living thing,
 you aim to flee,
 splitting into boggy mats
 the size of continents.
+
+<img src="img/frame-05.png" alt="" height="250" style="border: 1px solid #FFF;">
 
 Your "mind"
 (if we must call it that)
@@ -48,9 +60,11 @@ from the physical threat.
 
 [[To no avail.]]
 
-:: To no avail.
+:: To no avail. [prologue]
 Theia strikes Earth,
 as wayward siblings will.
+
+<img src="img/frame-06.png" alt="" height="250" style="border: 1px solid #FFF;">
 
 You do not feel physical pain.
 But you feel something is very wrong.
@@ -60,15 +74,18 @@ and drowned in fire.
 
 [[For the collision has cracked planets.]]
 
-:: For the collision has cracked planets.
+:: For the collision has cracked planets. [prologue]
 The worlds bloom, their mantles splattering
 across the silent, judgeless stars,
 then mix, split, wobble, coalesce
 under their own weight
-into //two// worlds,
-[[the Earth and the Moon.]]
+into //two// worlds...
 
-:: the Earth and the Moon.
+<img src="img/frame-07.png" alt="" height="200" style="border: 1px solid #FFF;">
+
+[[...the Earth and the Moon.]]
+
+:: ...the Earth and the Moon. [prologue]
 And there you are, entombed.
 A fragile whisp, a memory even,
 of what was once gigatons of biomass.
@@ -78,9 +95,11 @@ A snapshot of blind fear
 and lonliness
 and anger.
 
-[[One thought vibrating through the aeons.]]
+<img src="img/frame-08.png" alt="" height="200" style="border: 1px solid #FFF;">
 
-:: One thought vibrating through the aeons. [title]
+[[One compulsion vibrating through the aeons.]]
+
+:: One compulsion vibrating through the aeons. [title]
 
 ! Destroy All.
 !! A Choose Your Own<br>Rampage Story

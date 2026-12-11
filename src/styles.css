@@ -7,6 +7,18 @@ body {
   font-weight: 400;
   font-style: normal;
   font-size: 16px;
+  background-color: #000;
+}
+
+a {
+  color: #FFF;
+  text-decoration: underline;
+}
+
+body[data-tags~="prologue"] {
+  #passages .passage {
+    text-align: center;
+  }
 }
 
 body[data-tags~="title"] {
